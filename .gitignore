@@ -1,0 +1,6 @@
+node_modules
+dist
+.env
+tsc-errors.txt
+tsc-files.txt
+.DS_Store

@@ -1,0 +1,27 @@
+{
+  "name": "modhandshake",
+  "version": "0.0.0",
+  "description": "ModHandoff — onboarding and knowledge transfer assistant for mod teams",
+  "license": "BSD-3-Clause",
+  "main": "index.js",
+  "scripts": {
+    "build": "devvit build",
+    "upload": "devvit upload",
+    "playtest": "devvit playtest"
+  },
+  "devDependencies": {
+    "@devvit/public-api": "0.13.0",
+    "typescript": "5.4.5"
+  },
+  "keywords": [
+    "devvit",
+    "moderation",
+    "reddit",
+    "mod-tool"
+  ],
+  "dependencies": {
+    "devvit": "0.13.0"
+  },
+  "type": "module",
+  "private": true
+}
